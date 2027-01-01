@@ -1,0 +1,65 @@
+name: Report a Problem
+description: Something in BREncoder doesn't work as it should.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Everything here is public.**
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What you saw, and any message BREncoder showed.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to make it happen
+      placeholder: |
+        1. Open a video
+        2. Click Start
+        3. ...
+  - type: input
+    id: version
+    attributes:
+      label: BREncoder version
+      description: "On a Mac: BREncoder menu > About BREncoder."
+      placeholder: "0.42.0 -- Help > About BREncoder"
+  - type: dropdown
+    id: computer
+    attributes:
+      label: Computer
+      options:
+        - Windows
+        - macOS Apple Silicon
+        - macOS Intel
+        - Linux
+  - type: input
+    id: os-version
+    attributes:
+      label: System version
+      placeholder: "Windows 11, macOS 15.2, Ubuntu 24.04"
+  - type: input
+    id: graphics
+    attributes:
+      label: Graphics card
+      description: Optional.
+      placeholder: "NVIDIA RTX 3060, AMD Radeon 680M, Intel UHD 620"
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: |
+        Optional. An encode's log is saved beside the video it made, with the same name ending in `.log`; or right-click the job in History or the Queue and choose **Open Log**. Crash and error logs are in BREncoder's Logs folder: Windows `%LOCALAPPDATA%\BREncoder\Logs`, macOS `~/Library/Logs/BREncoder`, Linux `~/.local/state/brencoder/logs`.
+        File names and folder paths in a log are public here: remove what you don't want shown.
+      render: text
+  - type: markdown
+    attributes:
+      value: |
+        Screenshots help: drag images into the What happened box.
