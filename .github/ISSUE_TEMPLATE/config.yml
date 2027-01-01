@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: User Guide
+    url: https://brencoder.com/userguide/
+    about: Every window, tab and option.
+  - name: Known Issues
+    url: https://brencoder.com/userguide/known-issues/
+    about: What BREncoder doesn't do yet, and what to do instead.
