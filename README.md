@@ -76,7 +76,7 @@ certutil -hashfile BREncoder-Windows-x64-Setup.exe SHA256   # Windows
 The free trial has no time limit. Videos carry a watermark and stop at 10 minutes, and a few tools need a license.
 A license removes these limits.
 
-- Editions: Personal (1 computer, personal non-commercial use only), Professional (2 computers) and Studio
+- Editions: Personal (1 computer, personal non-commercial use only), Professional (1 computer) and Studio
   (5 computers). All editions have the same features (what runs still depends on the computer, above).
 - Licenses run for 30 days, 1 year or 5 years, or, where offered, Lifetime (for the current major version).
 - No automatic renewal: nothing is billed again.
